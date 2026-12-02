@@ -1,0 +1,6 @@
+target/
+faces/
+config.properties
+*.class
+.idea/
+*.iml

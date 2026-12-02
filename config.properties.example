@@ -1,0 +1,15 @@
+# Copy to config.properties (same folder you run the app from) and edit.
+# Environment variables DB_URL, DB_USER, DB_PASSWORD, FACES_DIR, CAMERA_INDEX,
+# MATCH_THRESHOLD, CONFIRM_FRAMES override anything set here.
+
+db.url=jdbc:mysql://localhost:3306/face_attendance?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
+
+faces.dir=faces
+camera.index=0
+
+# LBPH chi-square distance: LOWER = stricter. Typical useful range 40-90.
+match.threshold=70
+# A face must be recognised in this many consecutive frames before attendance is written.
+confirm.frames=4
