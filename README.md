@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Face Recognition Attendance (Java Swing + OpenCV + MySQL)
 
 Register students, capture their faces from a webcam, and mark attendance automatically
@@ -78,3 +79,7 @@ src/main/resources/haarcascade_frontalface_default.xml
 | camera.index | CAMERA_INDEX | 0 |
 | match.threshold | MATCH_THRESHOLD | 70 |
 | confirm.frames | CONFIRM_FRAMES | 4 |
+=======
+# FaceRecognitionAttendance
+give this in 350 character Developed a Face Recognition-Based Attendance Management System using Java, Swing, OpenCV, and MySQL. Implemented Haar Cascade for face detection and LBPH for recognition. Features include student registration, webcam-based face capture, automatic attendance marking, admin login, attendance reports, and CSV export.
+>>>>>>> 6de43f5b83c2d039dd9e3823d1ef7723932b9bbe
